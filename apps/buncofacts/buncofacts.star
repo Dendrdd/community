@@ -111,7 +111,7 @@ FACTS = [
     "A friendly attitude matters more than winning.",
     "A Bunco night can welcome experienced and new players.",
     "Every round gives everyone a fresh target number.",
-    "Three dice, six targets, and good company make Bunco."
+    "Three dice, six targets, and good company make Bunco.",
 ]
 
 def main(config):
